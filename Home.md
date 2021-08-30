@@ -4,8 +4,11 @@
 Over recent year I became interested in investigating the evolutionary history of bacterial genes. Specifically, I was curious how frequently genes switch their orientation as lagging strand encoding can lead to head-on replication-transcription conflicts. This concept is discussed in detail in a number of studies including:
 
 [Rocha and Danchin](https://pubmed.ncbi.nlm.nih.gov/14602916/)
+
 [Lang et. al](https://pubmed.ncbi.nlm.nih.gov/28802046/)
+
 [The Merrikh Lab](https://pubmed.ncbi.nlm.nih.gov/29856930/)
+
 [Andres Aguilera's lab](https://pubmed.ncbi.nlm.nih.gov/15775982/)
 
 

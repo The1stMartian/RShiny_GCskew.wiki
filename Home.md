@@ -1,8 +1,10 @@
 # [The GC Skew PlotR](https://the1stmartian.shinyapps.io/NYCDA-Shiny/) on ShinyApps.io.
 
-![conflicts](https://github.com/The1stMartian/RShiny_GCskew/blob/master/www/conflicts.png)
 
 ## Overview
+
+![conflicts](https://github.com/The1stMartian/RShiny_GCskew/blob/master/www/conflicts.png)
+
 Over recent year I became interested in investigating the evolutionary history of bacterial genes. Specifically, I was curious how frequently genes switch their orientation as lagging strand encoding can lead to head-on replication-transcription conflicts. This concept is discussed in detail in a number of studies including:
 
 [Rocha and Danchin](https://pubmed.ncbi.nlm.nih.gov/14602916/)
